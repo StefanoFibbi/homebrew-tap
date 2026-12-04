@@ -1,19 +1,19 @@
 {
-    "version": "0.0.1-beta.12",
+    "version": "0.0.1-beta.13",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/StefanoFibbi/ember/releases/download/v0.0.1-beta.12/ember_0.0.1-beta.12_windows_amd64.zip",
+            "url": "https://github.com/StefanoFibbi/ember/releases/download/v0.0.1-beta.13/ember_0.0.1-beta.13_windows_amd64.zip",
             "bin": [
                 "ember.exe"
             ],
-            "hash": "42e4f88f931235718f7671e21de360013923c5127afdab8a305d5cf1fa4a93a8"
+            "hash": "3b481dbff69f061f0d478f05b8a0bb96ab5f23c8b2d47b414d9a20c766420871"
         },
         "arm64": {
-            "url": "https://github.com/StefanoFibbi/ember/releases/download/v0.0.1-beta.12/ember_0.0.1-beta.12_windows_arm64.zip",
+            "url": "https://github.com/StefanoFibbi/ember/releases/download/v0.0.1-beta.13/ember_0.0.1-beta.13_windows_arm64.zip",
             "bin": [
                 "ember.exe"
             ],
-            "hash": "cd33185bac4c0b012008df83ed7541928b055e558f8730c26af24ddf4858ec17"
+            "hash": "e36699de9b6a20bf6e173549be5983d887dbb48adade04325f4ee8ad63fe263f"
         }
     },
     "homepage": "https://github.com/StefanoFibbi/ember",
